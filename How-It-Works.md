@@ -15,7 +15,7 @@ The first person to set it up becomes its owner. Other people on the computer ca
 
 - The server runs as an unprivileged system user (`snap_daemon`), never as root.
 - The only network port open is the game's own, 25565. RCON is switched off; the service talks to the server through its console.
-- The setup turns the whitelist on. Minecraft's own `online-mode` setting, on unless you change it, means only real Minecraft accounts can join.
+- By default anyone at home can join. Naming players (in the setup or under Players) and switching on the whitelist limits it to them - do that before opening the server to the internet. Minecraft's own `online-mode` setting, on unless you change it, means only real Minecraft accounts can join.
 - Downloads of the server are checked against Mojang's checksum.
 - Stopping always saves the world first. If the server won't stop, it is asked again, then told to shut down (which also saves), and only forced as a last resort.
 

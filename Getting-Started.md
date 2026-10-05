@@ -21,7 +21,7 @@ The first time, a short setup walks you through it:
 1. **The Minecraft EULA.** You must agree to it to run a server: https://aka.ms/MinecraftEULA
 2. **A name for your server.** Your family sees it in their Minecraft server list.
 3. **Memory.** The setup suggests an amount for your computer.
-4. **Who can play.** Type everyone's Minecraft name, separated by commas. Only these players can join. The first name becomes the *operator*, who can use cheats and server commands in the game.
+4. **Who can play.** Leave it empty, and anyone at home can join - that's how most families use it. Or type Minecraft names, separated by commas, to allow only those players; the first name becomes the *operator*, who can use cheats and server commands in the game. You can change this any time (see [[Players and Operators]]).
 
 ![Setup asks who can play](https://raw.githubusercontent.com/kz6fittycent/mc-server-installer/master/docs/screenshots/setup-players.png)
 
