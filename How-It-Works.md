@@ -14,10 +14,16 @@ The first person to set it up becomes its owner. Other people on the computer ca
 ## Safety
 
 - The server runs as an unprivileged system user (`snap_daemon`), never as root.
-- The only network port open is the game's own, 25565. RCON is switched off; the service talks to the server through its console.
+- The only network port open is the game's own, 25565. With [[Bedrock Players]] on, Bedrock's ports are open too: 19132 (TCP and UDP) and 19133 (UDP). RCON is switched off; the service talks to the server through its console.
 - By default anyone at home can join. Naming players (in the setup or under Players) and switching on the whitelist limits it to them - do that before opening the server to the internet. Minecraft's own `online-mode` setting, on unless you change it, means only real Minecraft accounts can join.
-- Downloads of the server are checked against Mojang's checksum.
+- Downloads of the server are checked against Mojang's checksum, and the Bedrock mods against Modrinth's.
 - Stopping always saves the world first. If the server won't stop, it is asked again, then told to shut down (which also saves), and only forced as a last resort.
+
+## Bedrock support
+
+With Bedrock on, the server runs on [Fabric](https://fabricmc.net), with [GeyserMC](https://geysermc.org) (which translates between Bedrock and Java) and Floodgate (which lets Bedrock players sign in with their Microsoft accounts). They come from [Modrinth](https://modrinth.com), built for the server's Minecraft version, and are checked for newer builds daily. They are kept apart from the world, in `/var/snap/mc-server-installer/common/bedrock`, so backups don't include them; turning Bedrock off simply runs the server without them.
+
+The `mount-observe` permission ([[Bedrock Players]]) is needed because Geyser asks Java which disk holds its files, which strict snap confinement otherwise blocks. It lets the snap read the list of mounted disks, nothing more.
 
 ## Where files are
 
@@ -25,6 +31,7 @@ The first person to set it up becomes its owner. Other people on the computer ca
 | --- | --- |
 | The server (world, settings, players) | `/var/snap/mc-server-installer/common/server` |
 | Backups | `/var/snap/mc-server-installer/common/backups` |
+| Bedrock support (downloads) | `/var/snap/mc-server-installer/common/bedrock` |
 | The service's log | `sudo snap logs mc-server-installer.service` |
 
 ## For support
