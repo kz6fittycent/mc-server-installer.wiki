@@ -1,8 +1,10 @@
 # Settings
 
-Press **s** in the menu.
+Open the menu (type `mc-server-installer` in a terminal) and press the **`s`** key - or click **Settings** on the menu's bottom line.
 
-![Settings](https://raw.githubusercontent.com/kz6fittycent/mc-server-installer/master/docs/screenshots/settings.png)
+In Settings, **Tab** moves to the next item (or use the mouse), **Space** turns a switch on or off - it's on when its green block is on the right - and **Save** keeps your changes. The window scrolls: the switches are further down.
+
+![Settings, scrolled down to its switches](https://raw.githubusercontent.com/wiki/kz6fittycent/mc-server-installer/images/settings-bedrock.png)
 
 - **Server name:** shown in your family's Minecraft server list.
 - **Memory:** how much memory the server may use, for example `4G`. 2 GB suits a few players; give more for more players or a big world. Leave enough for the computer itself.

@@ -1,8 +1,8 @@
 # Players and Operators
 
-Press **p** in the menu.
+Open the menu (type `mc-server-installer` in a terminal) and press the **`p`** key - or click **Players** on the menu's bottom line.
 
-![Players](https://raw.githubusercontent.com/kz6fittycent/mc-server-installer/master/docs/screenshots/players.png)
+![Players: who may join, the operators, who is playing now, and the whitelist switch](https://raw.githubusercontent.com/wiki/kz6fittycent/mc-server-installer/images/players.png)
 
 ## Who can join: the whitelist
 

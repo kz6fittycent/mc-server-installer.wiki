@@ -4,13 +4,26 @@ Minecraft comes in two kinds. **Java Edition** runs on computers. **Bedrock Edit
 
 ## Turning it on
 
-Press **s** for [[Settings]], switch on **Bedrock players can join**, and save. This downloads what's needed (about 50 MB), and then the server should be restarted.
+1. **Open the menu.** In a terminal, type `mc-server-installer` and press Enter. (Already open? Close any window inside it with **Esc** first.)
+2. **Open Settings: press the `s` key** on your keyboard. The bottom line of the menu lists these keys (**s Settings**). You can also click that word.
+3. **Switch on "Bedrock players can join (phones, tablets, consoles)".** In the Settings window, press **Tab** to move down until that switch is highlighted (or scroll down and click it), then press **Space** (or click it). A switch is **on** when its green block is on the right.
+
+   ![Settings, with "Bedrock players can join" switched on and highlighted](https://raw.githubusercontent.com/wiki/kz6fittycent/mc-server-installer/images/settings-bedrock.png)
+
+4. **Choose Save.** The menu downloads what Bedrock players need (about 50 MB); this takes a moment.
+5. **Restart the server**, so it starts with Bedrock: option **13** stops it, then start it again with the memory you use (options **4** to **8**).
 
 The top of the menu then shows the Bedrock address too: the same address, with port **19132**.
 
+![The menu's top shows "Bedrock (phones, tablets): 192.168.1.23 port 19132"](https://raw.githubusercontent.com/wiki/kz6fittycent/mc-server-installer/images/main-bedrock.png)
+
 ### "Newer Bedrock versions need this, once"
 
-If the menu shows this line, open a terminal and run:
+If the top of the menu shows this yellow line:
+
+![The menu's top shows "Newer Bedrock versions need this, once, in a terminal: sudo snap connect mc-server-installer:mount-observe"](https://raw.githubusercontent.com/wiki/kz6fittycent/mc-server-installer/images/main-bedrock-connect.png)
+
+open a terminal and run:
 
 ```
 sudo snap connect mc-server-installer:mount-observe
