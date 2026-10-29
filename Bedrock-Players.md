@@ -66,6 +66,13 @@ Bedrock support comes from free, open-source projects ([GeyserMC](https://geyser
 - **Option 18** (choose a version) only offers versions Bedrock support exists for. The older the version, the more likely it is that phones and tablets, which update themselves, can't connect to it. Bedrock works best on the latest Minecraft.
 - **Bedrock support is kept up to date every day.** New builds follow Bedrock's own updates. If nobody is playing, the server restarts by itself to use a new build; otherwise it is used at the next start.
 
+### "Geyser is out of date" in the game
+
+Operators may see a message in the game saying a newer Geyser is available. Usually there are two possible reasons:
+
+- **The server hasn't restarted since the update.** The new build is already downloaded, but players were on when it arrived. Stop the server (13) and start it again.
+- **The server is on an older Minecraft version** (option 18). Geyser is only made for the newest Minecraft, so on an older one it gets no more updates, and the message stays. That's harmless at first, but once Bedrock updates itself on players' devices, they may not be able to join. Option **1** goes back to the latest Minecraft, and Geyser updates with it.
+
 ## Turning it off
 
 Switch it off in [[Settings]] and restart the server. Bedrock players can no longer join; nothing else changes.

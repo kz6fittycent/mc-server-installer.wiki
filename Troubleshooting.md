@@ -27,6 +27,10 @@ then open the menu again.
 - Xbox, PlayStation and Switch can't add a server by themselves.
 - If the server is on an older Minecraft version (option 18), their game may be too new for it. Go back to the latest version (option 1).
 
+**Geyser says it's out of date**
+
+Restart the server (13, then start it again). If the message comes back, the server is probably on an older Minecraft version, which Geyser no longer updates. See [[Bedrock Players#geyser-is-out-of-date-in-the-game|Bedrock Players]].
+
 **"Only *name* can change this server"**
 
 Only the person who set the server up can change it. To hand it over: `sudo mc-server-installer.ctl set-owner user=THEIR_LOGIN_NAME`
