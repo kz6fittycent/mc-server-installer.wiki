@@ -68,10 +68,10 @@ Bedrock support comes from free, open-source projects ([GeyserMC](https://geyser
 
 ### "Geyser is out of date" in the game
 
-Operators may see a message in the game saying a newer Geyser is available. Usually there are two possible reasons:
+Operators may see a message in the game saying a newer Geyser is available. Usually there are two possible reasons, and the top of the menu says which it is:
 
-- **The server hasn't restarted since the update.** The new build is already downloaded, but players were on when it arrived. Stop the server (13) and start it again.
-- **The server is on an older Minecraft version** (option 18). Geyser is only made for the newest Minecraft, so on an older one it gets no more updates, and the message stays. That's harmless at first, but once Bedrock updates itself on players' devices, they may not be able to join. Option **1** goes back to the latest Minecraft, and Geyser updates with it.
+- **The server hasn't restarted since the update.** The new build is already downloaded, but players were on when it arrived. The menu says *"A newer Geyser (for Bedrock players) is downloaded."* Stop the server (13) and start it again.
+- **The server is on an older Minecraft version** (option 18). Geyser is only made for the newest Minecraft, so on an older one it gets no more updates, and the message stays. The menu says *"Geyser (for Bedrock players) is now only made for Minecraft …"*. That's harmless at first, but once Bedrock updates itself on players' devices, they may not be able to join. Option **1** goes back to the latest Minecraft, and Geyser updates with it.
 
 ## Turning it off
 

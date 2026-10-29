@@ -29,7 +29,7 @@ then open the menu again.
 
 **Geyser says it's out of date**
 
-Restart the server (13, then start it again). If the message comes back, the server is probably on an older Minecraft version, which Geyser no longer updates. See [[Bedrock Players#geyser-is-out-of-date-in-the-game|Bedrock Players]].
+The top of the menu says why. If it says a newer Geyser is downloaded, restart the server (13, then start it again). If it says Geyser is now only made for a newer Minecraft, option 1 moves the server to the latest. See [[Bedrock Players#geyser-is-out-of-date-in-the-game|Bedrock Players]].
 
 **"Only *name* can change this server"**
 
