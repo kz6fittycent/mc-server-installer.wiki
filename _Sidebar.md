@@ -4,6 +4,7 @@
 - [[Playing Together]]
 - [[Players and Operators]]
 - [[Bedrock Players]]
+- [[Mods]]
 - [[Backups and Restore]]
 - [[Minecraft Updates]]
 - [[Settings]]

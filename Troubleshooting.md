@@ -31,6 +31,18 @@ then open the menu again.
 
 The top of the menu says why. If it says a newer Geyser is downloaded, restart the server (13, then start it again). If it says Geyser is now only made for a newer Minecraft, option 1 moves the server to the latest. See [[Bedrock Players#geyser-is-out-of-date-in-the-game|Bedrock Players]].
 
+**The server won't start after adding a mod**
+
+Press **c**: Fabric's lines near the end name the mod and what it's missing, such as another mod, or a different Minecraft version. Add what it needs with **Find a mod** under [[Mods]], or remove the mod, then start the server again.
+
+**Players can't join after a mod was added**
+
+That mod is needed in players' own Minecraft too: the Mods screen says *players need it too*. Each player installs Fabric and the mod, for the server's Minecraft version. See [[Mods#do-players-need-the-mod-too|Mods]].
+
+**An update says a mod has no version for the new Minecraft yet**
+
+Wait for the mod to catch up (usually days or weeks), or remove it under [[Mods]] and update without it.
+
 **"Only *name* can change this server"**
 
 Only the person who set the server up can change it. To hand it over: `sudo mc-server-installer.ctl set-owner user=THEIR_LOGIN_NAME`
