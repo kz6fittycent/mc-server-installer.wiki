@@ -39,7 +39,7 @@ Press **c**: Fabric's lines near the end name the mod and what it's missing, suc
 
 That mod is needed in players' own Minecraft too: the Mods screen says *players need it too*. Each player installs Fabric and the mod, for the server's Minecraft version. See [[Mods#do-players-need-the-mod-too|Mods]].
 
-If a player with Fabric sees *Received … registry entries that are unknown to this client* and a name such as *libraryferret*, the server has a mod they don't. Often it is one your mod needs, not the mod you added: the Mods screen names it, for example *(and Library Ferret)*. The player adds that mod, from [Modrinth](https://modrinth.com), for the server's Minecraft version, and restarts their Minecraft.
+If a player with Fabric sees *Received … registry entries that are unknown to this client* and a name such as *libraryferret*, the server has a mod they don't. Often it is one your mod needs, not the mod you added: the Mods screen names it, for example *(and Library Ferret)*. The player adds that mod, from [Modrinth](https://modrinth.com), for the server's Minecraft version, and restarts their Minecraft. From 16.1 you can send them the mods they need instead: see [[Mods#give-players-the-mods|Give players the mods]].
 
 **An update says a mod has no version for the new Minecraft yet**
 
