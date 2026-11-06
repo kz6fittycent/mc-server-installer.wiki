@@ -41,6 +41,10 @@ It depends on the mod, and the Mods screen shows it for each one:
 
 A mod can run on the server alone and still need another mod that players must have. From 16.0 the menu follows what each mod needs. When you add such a mod, the menu names the extra mod, and the Mods screen shows it, for example *Better Villages · players need it too (and Library Ferret)*. Each player then installs Fabric and that extra mod, for the server's Minecraft version. From 16.1 the menu works this out again about a minute after each snap update, so the list is right soon after an update.
 
+Mods that change how the server works (performance, world generation, admin tools) usually run on the server alone. Mods that add new blocks, items or creatures need to be on every player's computer too. Mods like that generally don't work for [[Bedrock Players]].
+
+Mods that only change what a player sees, such as minimaps, shaders or Sodium, aren't for the server at all. Each player adds them to their own Minecraft. The menu won't add them to the server.
+
 ## Give players the mods
 
 A server can't send mods to someone's Minecraft by itself, so players have to install them first. From 16.1, **Pack for players** on the Mods screen makes that easier:
@@ -56,13 +60,10 @@ The file is small because it holds no mods, only which ones to get. The launcher
 - **Your own jar files** aren't on Modrinth, so they aren't in the pack. The menu reminds you to send those yourself if players need them. If they need Fabric API, the pack includes it.
 - **"Players may need it too":** if Modrinth doesn't say, the mod stays out of the pack and the menu names it, so you can check its page.
 - **Nothing to share:** if players don't need any mods, the menu says so and makes no file.
+- **It's a separate profile:** a pack gets its own game folder, so a player's resource packs, settings, worlds and saved servers don't show up in it at first. Nothing is deleted: they're still in the player's usual profile, and can be copied over.
 - **Keeping it current:** make a new pack when the mods or Minecraft change. Opening it updates the same profile, as long as the server name is the same.
 
 Bedrock players can't use a pack.
-
-Mods that change how the server works (performance, world generation, admin tools) usually run on the server alone. Mods that add new blocks, items or creatures need to be on every player's computer too. Mods like that generally don't work for [[Bedrock Players]].
-
-Mods that only change what a player sees, such as minimaps, shaders or Sodium, aren't for the server at all. Each player adds them to their own Minecraft. The menu won't add them to the server.
 
 ## When changes count
 
